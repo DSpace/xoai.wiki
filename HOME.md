@@ -27,6 +27,10 @@ Has already mentioned, the concept of Transformer is related with metadata trans
 
 The concept of filter is of the most importance. XOAI works with filters in order to provide selective item listings.
 
+### Show cases
+
+[OAI 2.0 (a.k.a XOAI) for DSpace](http://www.lyncode.com/dspace/addons/xoai/)
+
  - - -
 
 ### Service Providers
