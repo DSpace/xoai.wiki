@@ -26,4 +26,4 @@ The concept of filter is of the most importance. XOAI works with filters in orde
 
 **Easy to implement**
 
-It never been so easy to implement a Service provider solution. See how easy it is, just by example.
+It never been so easy to implement a Service provider solutions. See how easy it is, just by example.
