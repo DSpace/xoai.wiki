@@ -3,6 +3,10 @@
 XOAI is the most powerful and flexible [OAI-PMH](http://www.openarchives.org/OAI/openarchivesprotocol.html) Java Toolkit (developed by [Lyncode](http://www.lyncode.com "Lyncode Web and Mobile development")). XOAI contains common Java classes allowing to easily 
 implement OAI-PMH data and service providers.
 
+XOAI is an Open Source initiative.
+
+![Open Source OSI](http://opensource.org/files/osi_standard_logo.png)
+
 - - - 
 
 ### Data Providers
