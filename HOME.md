@@ -5,6 +5,8 @@ implement OAI-PMH data and service providers.
 
 ## Why is XOAI better?
 
+- - - 
+
 ### Data Providers
 
 **Easy to implement**
@@ -26,6 +28,8 @@ Has already mentioned, the concept of Transformer is related with metadata trans
 **Filters**
 
 The concept of filter is of the most importance. XOAI works with filters in order to provide selective item listings.
+
+ - - -
 
 ### Service Providers
 
