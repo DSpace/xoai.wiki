@@ -5,7 +5,7 @@ implement OAI-PMH data and service providers.
 
 XOAI is an Open Source initiative.
 
-![Open Source OSI](http://opensource.org/files/osi_standard_logo.png)
+![Open Source OSI](http://opensource.org/files/osi_greyscale_logo.png)
 
 - - - 
 
