@@ -13,4 +13,4 @@ OAI Proxy is a good example of XOAI application, as it uses the Data Provider an
 **Data Source**
 
 * SOLR index
-* It stores only Unqualified Dublin Core fields ([oai_dc](http://www.openarchives.org/OAI/2.0/oai_dc.xsd))
+* It stores only Unqualified Dublin Core fields, as this proxy only harvest OAI interfaces using the [oai_dc](http://www.openarchives.org/OAI/2.0/oai_dc.xsd) schema.
