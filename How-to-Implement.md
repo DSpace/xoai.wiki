@@ -17,6 +17,6 @@ OAI Proxy is a good example of XOAI application, as it uses the Data Provider an
 
 So we first start by extending the following classes:
 
-* [AbstractItem](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractItem.java)
-* [AbstractItemRepository](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractItemRepository.java)
-* [AbstractSetRepository](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractSetRepository.java)
+* [AbstractItem](http://www.lyncode.com/java/xoai/doc/com/lyncode/xoai/dataprovider/data/AbstractItem.html)
+* [AbstractItemRepository](http://www.lyncode.com/java/xoai/doc/com/lyncode/xoai/dataprovider/data/AbstractItemRepository.html)
+* [AbstractSetRepository](http://www.lyncode.com/java/xoai/doc/com/lyncode/xoai/dataprovider/data/AbstractSetRepository.html)
