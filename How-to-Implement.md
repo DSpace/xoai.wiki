@@ -10,7 +10,7 @@ The following tutorial will make use of a specific use case, that is, an **OAI P
 
 OAI Proxy is a good example of XOAI application, as it uses the Data Provider and Service Provider features. Within this tutorial, we will only focus at the development of the Data Provider interface. So first, the description of the data source.
 
-**Data Source**
-
-* SOLR index
-* It stores only Unqualified Dublin Core fields, as this proxy only harvest OAI interfaces using the [oai_dc](http://www.openarchives.org/OAI/2.0/oai_dc.xsd) schema.
+> **Data Source**
+> 
+> * SOLR index
+> * It stores only Unqualified Dublin Core fields, as this proxy only harvest OAI interfaces using the [oai_dc](http://www.openarchives.org/OAI/2.0/oai_dc.xsd) schema.
