@@ -1,5 +1,7 @@
 **Under the wood**
 
+More about XOAI Architecture.
+
 [XOAI Architecture](/lyncode/xoai/wiki/XOAI-Data-Provider-Architecture)
 
 **Easy to implement**
