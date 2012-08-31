@@ -14,9 +14,7 @@ implement OAI-PMH data and service providers.
 
 ### Service Providers
 
-**Easy to implement**
-
-It never been so easy to implement a Service provider solutions. See how easy it is, just by [example](/lyncode/xoai/wiki/Service-Provider).
+[Documentation](/lyncode/xoai/wiki/Service-Provider).
 
 - - -
 
