@@ -5,4 +5,4 @@ The followign explanation will make use of a specific use case, that is, an **OA
 > 
 > An OAI Proxy is a service that allows one to harvest repositories into a single data source, then exposing the harvested data throw an OAI Interface. 
 
-OAI Proxy is a good example of XOAI application, as it uses the Data Provider and Service Provider features in it. Within this sample, we will only focus at the development of the Data Provider feature. 
+OAI Proxy is a good example of XOAI application, as it uses the Data Provider and Service Provider features. Within this tutorial, we will only focus at the development of the Data Provider interface. 
