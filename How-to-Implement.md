@@ -14,3 +14,9 @@ OAI Proxy is a good example of XOAI application, as it uses the Data Provider an
 > 
 > * SOLR index
 > * It stores only Unqualified Dublin Core fields, as this proxy only harvest OAI interfaces using the [oai_dc](http://www.openarchives.org/OAI/2.0/oai_dc.xsd) schema.
+
+So we first start by extending the following classes:
+
+* [AbstractItem](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractItem.java)
+* [AbstractItemRepository](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractItemRepository.java)
+* [AbstractSetRepository](https://github.com/lyncode/xoai/blob/master/src/main/java/com/lyncode/xoai/dataprovider/data/AbstractSetRepository.java)
