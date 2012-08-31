@@ -2,7 +2,7 @@
 
 To develop a Data Provider using XOAI one just need to implement the Data Source.
 
-[How to implement?](/lyncode/xoai/wiki/howtoimplement)
+[How to implement?](/lyncode/xoai/wiki/How-to-Implement)
 
 **Contexts**
 
