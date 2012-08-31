@@ -14,7 +14,7 @@ implement OAI-PMH data and service providers.
 
 ### Service Providers
 
-[Documentation](/lyncode/xoai/wiki/Service-Provider).
+[Documentation](/lyncode/xoai/wiki/Service-Provider)
 
 - - -
 
