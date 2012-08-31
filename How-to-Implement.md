@@ -1,6 +1,5 @@
 To implement your OAI Data Provider using XOAI you'll only need to provide a specific implementation for your data source, just that.
-
-We'll start with the example of an **OAI Proxy**. 
+The followign explanation will make use of a specific use case, that is, an **OAI Proxy**. 
 
 > **What is an OAI Proxy?**
 > 
