@@ -21,10 +21,3 @@ implement OAI-PMH data and service providers.
 ## Javadocs
 
 [View](http://www.lyncode.com/java/xoai/doc/index.html)
-
-
-## Open Source Initiative
-
-XOAI is an Open Source initiative.
-
-![Open Source OSI](http://opensource.org/files/osi_greyscale_logo.png)
