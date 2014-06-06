@@ -1,4 +1,4 @@
-**Under the wood**
+**Under the hood**
 
 More about XOAI Architecture.
 
